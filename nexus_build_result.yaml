@@ -1,0 +1,7 @@
+language: solidity
+build_targets:
+  - .
+installation_script: "forge build"
+run_test_command: "forge test"
+developer_note: "OpenZeppelin libs must be v4.9.6. The lib/ directory has correct versions checked out. Do NOT run git submodule update as .gitmodules points to wrong HEAD revisions."
+blocking_error: ""
